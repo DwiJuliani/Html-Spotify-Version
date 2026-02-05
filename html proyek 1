@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas HTML Semantic - Spotify Version</title>
+</head>
+<body>
+
+    <header>
+        <h1>Website Profil Mahasiswa</h1>
+        <p>Tujuan halaman ini dibuat atas keperluan tugas kuliah praktikum HTML dasar.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Profil</h2>
+            <p>
+                Nama: Dwi Juliani<br>
+                NPM: G1A024084<br>
+                Program Studi: Teknik Informatika
+            </p>
+        </section>
+
+        <section>
+            <h2>I Love Listening to Music</h2>
+            <p>Jadi aku dengerin lagu lewat <strong>Spotify</strong>, ini beberapa genre favoritku:</p>
+            <ul>
+                <li>RnB</li>
+                <li>Indie</li>
+                <li>Classic Rock</li>
+    </ul>
+</section>
+            <h2>Spotify Album Versiku</h2>
+            <p>Karena aku suka bgt dengerin lagu, aku buatin playlist dengan lagu' kesukaan aku di sini:</p>
+            <a href="https://open.spotify.com/playlist/0WoTK0TDBm4l7MyOeaLne4?si=4fdbbbc404c14516" target="_blank">
+                Lihat Album Spotify Versi Dwiii
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>maaciii - Praktikum HTML Dasar</p>
+    </footer>
+
+</body>
+</html>
